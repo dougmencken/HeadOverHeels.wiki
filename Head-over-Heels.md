@@ -8,4 +8,4 @@
 
 You may play on Windows® too
 
-![headoverheels-v1.30pre-windows](https://user-images.githubusercontent.com/3457110/31890497-542b0518-b7d1-11e7-8c08-84ca4ddcb34a.png)
+![headoverheels-v1.30pre-windows](https://user-images.githubusercontent.com/3457110/31950351-66d04fc4-b8a9-11e7-9005-ba848f5bbe0a.png)
