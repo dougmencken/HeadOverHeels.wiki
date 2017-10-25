@@ -7,5 +7,5 @@ Use [ option / alt  ] & [ shift ] & •
 * [ = ( + ) ] to add one live for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
 * [ f ] to toggle between drawing at full screen and drawing in window at any time
-* [ b ] to toggle drawing of scenery borders
+* [ b ] to toggle drawing of scenery’s background
 * [ numpad 4 ], [ numpad 6 ], [ numpad 8 ], [ numpad 2 ] to move camera
