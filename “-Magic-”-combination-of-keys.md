@@ -1,8 +1,8 @@
-Use [ option / alt  ] & [ shift ] & ...
+Use [ option / alt  ] & [ shift ] & 
 
-... [ r ] to restart current room
-... [ j ] to summon another character in active room
-... [ i ] for infinite lives
-... [ c ] for inviolability
-... [ = ( + ) ] to add one live for active character, 99 is maximum, limit superior
-... [ - ] to remove fences in room, it’s very useful in first rooms
+* [ r ] to restart current room
+* [ j ] to summon another character in active room
+* [ i ] for infinite lives
+* [ c ] for inviolability
+* [ = ( + ) ] to add one live for active character, 99 is maximum, limit superior
+* [ - ] to remove fences in room, it’s very useful in first rooms
