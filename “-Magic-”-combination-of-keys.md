@@ -1,4 +1,4 @@
-Use [ option / alt  ] & [ shift ] & 
+Use [ option / alt  ] & [ shift ] & •
 
 * [ r ] to restart current room
 * [ j ] to summon another character in active room
@@ -6,3 +6,6 @@ Use [ option / alt  ] & [ shift ] &
 * [ c ] for inviolability
 * [ = ( + ) ] to add one live for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
+* [ f ] to toggle between drawing at full screen and drawing in window at any time
+* [ b ] to toggle drawing of scenery borders
+* [ numpad 4 ], [ numpad 6 ], [ numpad 8 ], [ numpad 2 ] to move camera
