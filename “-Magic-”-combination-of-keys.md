@@ -13,7 +13,7 @@ Use [ option / alt  ] & [ shift ] & •
 
 Inside screen of credits, [ option / alt  ] & [ shift ] & •
 
-* [ space ] scrolls it backwards
+* [ space ] scrolls it backwards and without [ option / alt  ] just stops scrolling
 * [ left ], [ right ] moves field of text
 * [ numpad 0 ] resets horizontal offset to 0
 * [ l ] aligns it left
