@@ -10,3 +10,11 @@ Use [ option / alt  ] & [ shift ] & •
 * [ b ] to toggle drawing of scenery’s background
 * [ t ] to toggle playing of melodies on entry to room
 * [ numpad 4 ], [ numpad 6 ], [ numpad 8 ], [ numpad 2 ] to move camera
+
+Inside screen of credits, [ option / alt  ] & [ shift ] & •
+
+* [ left ], [ right ] moves field of text
+* [ numpad 0 ] resets horizontal offset to 0
+* [ l ] aligns it left
+* [ c ] aligns it center
+* [ r ] aligns it right
