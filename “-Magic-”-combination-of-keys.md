@@ -3,7 +3,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ r ] to restart current room
 * [ j ] to summon another character in active room
 * [ i ] for infinite lives
-* [ c ] for inviolability
+* [ c ] for inviolability, in other words “ immunity to collisions with mortal items ”
 * [ = ( + ) ] to add one life for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
 * [ f ] to toggle between drawing at full screen and drawing in window at any time
@@ -13,7 +13,7 @@ Use [ option / alt  ] & [ shift ] & •
 
 Inside screen of credits, [ option / alt  ] & [ shift ] & •
 
-* [ space ] scrolls it backwards and without [ option / alt  ] just stops scrolling
+* [ space ] scrolls it backwards and without [ option / alt  ] just stops scrolling, while just [ space ] without “ modifiers ” speeds up scrolling
 * [ left ], [ right ] moves field of text
 * [ numpad 0 ] resets horizontal offset to 0
 * [ l ] aligns it left
