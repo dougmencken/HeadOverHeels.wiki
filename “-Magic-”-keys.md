@@ -6,6 +6,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ c ] for inviolability, in other words “ immunity to collisions with mortal items ”
 * [ = ( + ) ] to add one life for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
+* [ l ] to liberate planet, planet’s crown appears in active room, and when all crowns are collected teleport active player to the last room
 * [ f ] to toggle between drawing at full screen and drawing in window at any time
 * [ b ] to toggle drawing of scenery’s background
 * [ t ] to toggle playing of melodies on entry to room
