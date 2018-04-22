@@ -13,6 +13,13 @@ Use [ option / alt  ] & [ shift ] & •
 * [ t ] to toggle playing of melodies on entry to room
 * [ numpad 4 ], [ numpad 6 ], [ numpad 8 ], [ numpad 2 ] to move camera
 
+Characters may fly
+
+* [ alt / option ] [ page up ] to begin to fly
+* [ alt / option ] [ page down ] to end flying and feel gravity again
+* [ shift ] [ page down ] to move down when flying
+* { chosen key for jump } to move up when flying
+
 Inside screen of credits, [ option / alt  ] & [ shift ] & •
 
 * [ space ] scrolls it backwards and without [ option / alt  ] just stops scrolling, while just [ space ] without “ modifiers ” speeds up scrolling
