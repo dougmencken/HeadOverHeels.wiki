@@ -11,7 +11,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ f ] to toggle between drawing at full screen and drawing in window at any time
 * [ b ] to toggle drawing of scenery’s background
 * [ t ] to toggle playing of melodies on entry to room
-* [ numpad 4 ], [ numpad 6 ], [ numpad 8 ], [ numpad 2 ] to move camera
+* [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move camera
 
 Characters may fly
 
@@ -19,6 +19,12 @@ Characters may fly
 * [ alt / option ] [ page down ] to end flying and feel gravity again
 * [ shift ] [ page down ] to move down when flying
 * { chosen key for jump } to move up when flying
+
+Miniature of room
+
+* [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize miniature
+
+_To see miniature switch scenery’s background off using [ option / alt  ] [ shift ] [ b ] or via game’s video menu_
 
 Inside screen of credits, [ option / alt  ] & [ shift ] & •
 
