@@ -12,7 +12,8 @@ Use [ option / alt  ] & [ shift ] & •
 * [ b ] to toggle drawing of scenery’s background
 * [ t ] to toggle playing of melodies on entry to room
 * [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move camera
-* [ keypad 5 ] to center room on screen
+* [ keypad 5 ] to center camera on room
+* [ keypad 0 ] to center camera on character
 
 Characters may fly
 
