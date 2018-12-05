@@ -14,6 +14,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move camera
 * [ keypad 5 ] to center camera on room
 * [ keypad 0 ] to center camera on character
+* [ . ] to toggle drawing on transparency chequerboard
 
 Characters may fly
 
