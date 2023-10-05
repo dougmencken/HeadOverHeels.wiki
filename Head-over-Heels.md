@@ -1,6 +1,6 @@
 ## Head over Heels, the free and open source remake of game
 
-![main menu](https://user-images.githubusercontent.com/3457110/31738031-55e744c4-b417-11e7-9c2d-4f3954b07812.png)
+![main menu (v1.4dev october 5th mmxxiii)](https://github.com/dougmencken/HeadOverHeels/assets/3457110/ff0d28f8-ca0a-4066-808b-0cf2aa76dd5b)
 
 ![safari](https://user-images.githubusercontent.com/3457110/31738049-622c9af4-b417-11e7-8b92-a6b1220a4822.png)
 
