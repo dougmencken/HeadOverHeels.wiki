@@ -1,4 +1,4 @@
-## Head over Heels, the free and open source remake of game
+## Head over Heels, the free and open source remake of the game
 
 ![main menu (v1.4dev october 5th mmxxiii)](https://github.com/dougmencken/HeadOverHeels/assets/3457110/ff0d28f8-ca0a-4066-808b-0cf2aa76dd5b)
 
