@@ -9,3 +9,7 @@ https://computeremuzone.com/ficha/93/head-over-heels-remake&sec=remakes&l=en
 ### The reverse engineered version of original Head over Heels for ZX Spectrum
 
 https://github.com/simon-frankau/head-over-heels
+
+### The interview with Jon Ritman, the creator of the original Head over Heels game
+
+https://www.eurogamer.net/the-making-of-head-over-heels
