@@ -6,7 +6,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ c ] for inviolability, in other words “ immunity to collisions with mortal items ”
 * [ = ( + ) ] to add one life for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
-* [ v ] to make items in room don’t disappear on jump into
+* [ d ] to make items in room don’t disappear on jump into
 * [ l ] to liberate planet, planet’s crown appears in active room, and when all crowns are collected teleport active player to the last room
 * [ f ] to toggle between drawing at full screen and drawing in window at any time
 * [ b ] to toggle drawing of scenery’s background
@@ -15,7 +15,7 @@ Use [ option / alt  ] & [ shift ] & •
 * [ keypad 5 ] to center camera on room
 * [ keypad 0 ] to center camera on character
 * [ . ] to toggle drawing on the transparency chequerboard
-* [ print screen ] to record what happens on the game's screen
+* [ v ] to record what happens on the game's screen
 
 Characters may fly
 
