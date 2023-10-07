@@ -2,7 +2,7 @@
 
 https://www.rllmukforum.com/index.php?/topic/332747-the-open-source-remake-of-head-over-heels-not-retrospec%E2%80%99s/
 
-### The Jorge Rodríguez' ( @helmantika ) version 1.0.1 on `computeremuzone.com`
+### The Jorge “helmantika” Rodríguez' version 1.0.1 on `computeremuzone.com`
 
 https://computeremuzone.com/ficha/93/head-over-heels-remake&sec=remakes&l=en
 
