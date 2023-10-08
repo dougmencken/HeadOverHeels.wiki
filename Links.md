@@ -17,3 +17,7 @@ https://www.eurogamer.net/the-making-of-head-over-heels
 ### “Interactivity and signification in Head Over Heels” by Jan Van Looy
 
 https://www.gamestudies.org/0302/vanlooy/
+
+### Ricardo Rodriguez on `zxart.ee`
+
+https://zxart.ee/eng/authors/r/ricardo-rodriguez1/
