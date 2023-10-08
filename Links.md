@@ -21,3 +21,9 @@ https://www.gamestudies.org/0302/vanlooy/
 ### Ricardo Rodriguez on `zxart.ee`
 
 https://zxart.ee/eng/authors/r/ricardo-oyon-rodriguez/
+
+### The profile of Jorge Rodríguez Santos on `linkedin.com`
+
+https://ae.linkedin.com/in/jorge-rodr%C3%ADguez-santos-7914b164
+
+![Screenshot_20231008-224843](https://github.com/dougmencken/HeadOverHeels/assets/3457110/6bd8ecd3-950f-4d2d-b8cc-b4e6ace3e0f7)
