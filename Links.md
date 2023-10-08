@@ -13,3 +13,7 @@ https://github.com/simon-frankau/head-over-heels
 ### The interview with Jon Ritman, the creator of the original Head over Heels game
 
 https://www.eurogamer.net/the-making-of-head-over-heels
+
+### “Interactivity and signification in Head Over Heels” by Jan Van Looy
+
+https://www.gamestudies.org/0302/vanlooy/
