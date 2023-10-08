@@ -20,4 +20,4 @@ https://www.gamestudies.org/0302/vanlooy/
 
 ### Ricardo Rodriguez on `zxart.ee`
 
-https://zxart.ee/eng/authors/r/ricardo-rodriguez1/
+https://zxart.ee/eng/authors/r/ricardo-oyon-rodriguez/
