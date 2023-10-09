@@ -10,6 +10,10 @@ https://computeremuzone.com/ficha/93/head-over-heels-remake&sec=remakes&l=en
 
 https://github.com/simon-frankau/head-over-heels
 
+### Play Head Over Heels for ZX Spectrum online on `OldGames.sk`
+
+https://online.oldgames.sk/play/spectrum/head-over-heels/7991
+
 ### The interview with Jon Ritman, the creator of the original Head over Heels game
 
 https://www.eurogamer.net/the-making-of-head-over-heels
