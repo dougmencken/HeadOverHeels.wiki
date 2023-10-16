@@ -14,7 +14,7 @@ https://github.com/simon-frankau/head-over-heels
 
 https://online.oldgames.sk/play/spectrum/head-over-heels/7991
 
-### The interview with Jon Ritman, the creator of the original Head over Heels game
+### “The making of Head Over Heels”
 
 https://www.eurogamer.net/the-making-of-head-over-heels
 
