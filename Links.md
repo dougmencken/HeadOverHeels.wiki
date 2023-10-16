@@ -18,6 +18,10 @@ https://online.oldgames.sk/play/spectrum/head-over-heels/7991
 
 https://www.eurogamer.net/the-making-of-head-over-heels
 
+### Chatting with Bernie Drummond on `wizwords.net`
+
+https://www.wizwords.net/chatting-with-bernie-drummond
+
 ### “Interactivity and signification in Head Over Heels” by Jan Van Looy
 
 https://www.gamestudies.org/0302/vanlooy/
