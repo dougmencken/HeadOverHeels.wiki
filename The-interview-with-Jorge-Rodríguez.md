@@ -6,6 +6,8 @@
 
 septiembre 2004 | September 2004
 
+![Screenshot_20231020-153054](https://github.com/dougmencken/HeadOverHeels/assets/3457110/3c892067-ed57-42fd-9678-ec1ff5555614)
+
 [ JORGE RODRÍGUEZ ](https://web.archive.org/web/20061103151514/http://www.remakeszone.com/gente/quien.php?id=19&lng=spanish)
 
 _Hola Jorge. Gracias por encontrar un hueco para esta entrevista... Empecemos con una pregunta "clásica": ¿Cómo recuerdas tu primer contacto con el mundo de los videojuegos?_
