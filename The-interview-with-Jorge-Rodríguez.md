@@ -36,7 +36,7 @@ When my father expanded the memory to 48K it was a hit. After going crazy with "
 
 _¿Por qué crees que los isométricos son juegos tan idolatrados por los aficionados a los 8 bits?_
 
-_Why do you think isometric games are so idolized by 8-bit fans?_
+_Why do you think isometric games are so idolized by the fans of 8 bits?_
 
 Son el nacimiento de un nuevo género y sientan las bases para tantos otros. Los arcades pueden ser muy entretenidos pera la tridimensionalidad introduce una atmósfera que a mi particularmente me atrapa. Además los juegos isométricos conceden mucha más libertad al no tener que ceñirte a la línea impuesta en un arcade. Evidentemente estoy hablando de videoaventuras isométricas, pues "Zaxxon" no era un arcade más divertido que otros por realizarse en esta perspectiva.
   
