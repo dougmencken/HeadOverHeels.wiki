@@ -56,7 +56,7 @@ El poder llevar a dos personajes una vez separados, otras juntos, ese equilibrio
 
 I already knew the chubby Batman when I picked up "Head over Heels". I quite liked "Batman" but nothing compares to "Head over Heels".
 
-Being able to carry two characters once separated, sometimes together, that balance between the characteristics of both and, above all, the plot left me absorbed. From the graphics , without comments. I remember that I wrote a short story for school in 6th or 7th year of EGB based on the plot of the game for a literary contest and I won first prize :-) The truth is that the credit for that prize should have gone to Ritman.
+Being able to carry two characters once separated, sometimes together, that balance between the characteristics of both and, above all, the plot left me absorbed. From the graphics, without comments. I remember that I wrote a short story for school in 6th or 7th year of EGB based on the plot of the game for a literary contest and I won first prize :-) The truth is that the credit for that prize should have gone to Ritman.
 
 _¿Por qué elegiste este juego para desarrollar tu primer remake?_
 
@@ -126,9 +126,9 @@ Gracias por lo de veterano :-) A nadie escapa que el fenómeno de las reconstruc
 
 Ahora bien, la pregunta del millón es por qué. Es un fenómeno curioso donde entra la nostalgia, las ganas de aprender, de colaborar con gente y -hablo por mí- de poder realizar videojuegos que ven la luz y que de otra manera sería imposible que lo hiciesen o, al menos, que tuviesen repercusión.
 
-Thanks for being a veteran :-) No one can escape the fact that the phenomenon of remakes two years ago is impressive. Gone are those solitary pioneers like Kakarot. There are many people who have started making their versions of the classics and this seems unstoppable. The same can be said about our country where there are quite a few groups and people making great remakes.
+Thanks for being a veteran :-) No one can escape the fact that the phenomenon of remakes two years ago is impressive. Gone are those solitary pioneers like Kakarot. There are many people who have started making their versions of the classics and this seems unstoppable. The same can be said about our country where there are quite a few groups and people making great "remakes".
 
-Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in , the desire to learn , to collaborate with people and -speaking for myself- to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
+Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in, the desire to learn, to collaborate with people and -speaking for myself- to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
 
 _Eso es todo, Jorge. Enhorabuena por el trabajo realizado hasta ahora y suerte en el futuro... Si quieres añadir algo más a la entrevista, éste es tu momento... :-)_
 
@@ -139,5 +139,3 @@ Simplemente, agredecer de corazón a Remakes Zone el interés que ha mostrado 
 Simply, I would like to heartily thank Remakes Zone for the interest they have shown in the project from the beginning and for the support you have given me. Thank you.
 
 _© 2004 Alex Belencoso 4 para Remakes Zone_
-
-REMAKES ZONE © 2001-2006 [Addax MultiMedia4](https://web.archive.org/web/20061103151514/mailto:addaxmultimedia@remakeszone.com)
