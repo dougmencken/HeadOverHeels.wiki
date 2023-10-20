@@ -12,7 +12,7 @@ septiembre 2004 | September 2004
 
 _Hola Jorge. Gracias por encontrar un hueco para esta entrevista... Empecemos con una pregunta "clásica": ¿Cómo recuerdas tu primer contacto con el mundo de los videojuegos?_
 
-_Hello Jorge. Thank you for finding time for this interview... Let's start with a "classic" question: How do you remember your first contact with the world of video games?_
+_Hello Jorge. Thank you for finding time for this interview... Let's begin with a "classic" question: How do you remember your first contact with the world of video games?_
 
 Gracias a vosotros por vuestro interés.
 
@@ -20,7 +20,7 @@ El 6 de septiembre de 1984 mi padre llegó con un ZX Spectrum de 16K bajo 
 
 Thank you for your interest.
 
-On September 6, 1984, my father arrived with a 16K ZX Spectrum under his arm and although it took me a few weeks to lose my fear of that "device" -I had never seen a computer in my life- there came a moment when I became with it and, obviously, at first I limited myself to loading games. Does anyone remember "The Wall" from the movie "Horizons"? Well, that was the first video game I could have fun with.
+On September 6, 1984, my father arrived with a 16K ZX Spectrum under his arm and although it took me a few weeks to lose my fear of that "device" -I had never seen a computer in my life- there came the moment when I grabbed it and, obviously, at first I limited myself to loading games. Does anyone remember "The Wall" from the movie "Horizons"? Well, that was the first video game I could have fun with.
 
 _¿Y con cuáles empezaste a engancharte? ¿Qué géneros te parecían más adictivos?_
 
