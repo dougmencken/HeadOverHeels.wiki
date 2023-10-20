@@ -16,11 +16,11 @@ _Hello Jorge. Thank you for finding time for this interview... Let's begin with 
 
 Gracias a vosotros por vuestro interés.
 
-El 6 de septiembre de 1984 mi padre llegó con un ZX Spectrum de 16K bajo el brazo y aunque me costó algunas semanas perderle el miedo a ese "aparato" -no había visto un ordenador en mi vida- llegó un momento en el que me hice con él y, evidentemente, al principio me limité a cargar juegos. ¿Alguién recuerda "El muro" de la cinta "Horizons"? Pues ése fue el primer videojuego con el que pude divertirme.
+El 6 de septiembre de 1984 mi padre llegó con un ZX Spectrum de 16K bajo el brazo y aunque me costó algunas semanas perderle el miedo a ese "aparato" —no había visto un ordenador en mi vida— llegó un momento en el que me hice con él y, evidentemente, al principio me limité a cargar juegos. ¿Alguién recuerda "El muro" de la cinta "Horizons"? Pues ése fue el primer videojuego con el que pude divertirme.
 
 Thank you for your interest.
 
-On September 6, 1984, my father arrived with a 16K ZX Spectrum under his arm and although it took me a few weeks to lose my fear of that "device" -I had never seen a computer in my life- there came the moment when I grabbed it and, obviously, at first I limited myself to loading games. Does anyone remember "The Wall" from the movie "Horizons"? Well, that was the first video game I could have fun with.
+On September 6, 1984, my father arrived with a 16K ZX Spectrum under his arm and although it took me a few weeks to lose my fear of that "device" —I had never seen a computer in my life— there came the moment when I grabbed it and, obviously, at first I limited myself to loading games. Does anyone remember "The Wall" from the movie "Horizons"? Well, that was the first video game I could have fun with.
 
 _¿Y con cuáles empezaste a engancharte? ¿Qué géneros te parecían más adictivos?_
 
@@ -72,7 +72,7 @@ _What experience did you have as a programmer? What tools did you and do you usu
 
 Bueno, soy ingeniero informático y como programador bastante experiencia. En lo que a juegos se refiere me acerqué a Direct X 3.0 en su momento y no pasé de hacer "chapuzas" en dos dimensiones, por lo que he penado (estoy penando) bastante con el "remake". En principio, utilicé Visual C++ y DirectX para trabajar pero ahora que el juego está en plena reconversión he optado por usar herramientas de libre distribución (Dev-Cpp y los entornos de programación de Linux) y paquetes como Allegro o SDL.
 
-Well, I am a computer engineer and have a lot of experience as a programmer. As far as games are concerned, I approached Direct X 3.0 at the time and I didn't go beyond making "botched" things in two dimensions, so I have suffered (I am suffering) a lot with the "remake". In principle, I used Visual C++ and DirectX to work but now that the game is in complete reconversion I have chosen to use free distribution tools (Dev-Cpp and Linux programming environments) and packages like Allegro or SDL.
+Well, I am a computer engineer and have a lot of experience as a programmer. As far as games are concerned, I approached Direct X 3.0 at the time and I didn't go beyond making "botched" things in two dimensions, so I have suffered (I am suffering) a lot with the "remake". In principle, I used Visual C++ and DirectX for work but now when the game is in a complete reconversion I have chosen to use free development tools (Dev-Cpp and Linux programming environments) and packages like Allegro or SDL.
 
 _El proyecto planteado fue muy ambicioso pero has tenido la suerte de contar con muchos colaboradores, ¿verdad?_
 
@@ -124,11 +124,11 @@ _From the point of view of a reconstruction veteran, how do you evaluate these l
 
 Gracias por lo de veterano :-) A nadie escapa que el fenómeno de las reconstrucciones de dos años a esta parte resulta impresionante. Lejos quedan ya aquellos solitarios pioneros como Kakarot. Hay mucha gente que se ha puesto a realizar sus versiones de los clásicos y esto parace imparable. Lo mismo se puede decir de nuestro país donde hay bastantes grupos y personas realizando "remakes" buenísimos.
 
-Ahora bien, la pregunta del millón es por qué. Es un fenómeno curioso donde entra la nostalgia, las ganas de aprender, de colaborar con gente y -hablo por mí- de poder realizar videojuegos que ven la luz y que de otra manera sería imposible que lo hiciesen o, al menos, que tuviesen repercusión.
+Ahora bien, la pregunta del millón es por qué. Es un fenómeno curioso donde entra la nostalgia, las ganas de aprender, de colaborar con gente y —hablo por mí— de poder realizar videojuegos que ven la luz y que de otra manera sería imposible que lo hiciesen o, al menos, que tuviesen repercusión.
 
 Thanks for being a veteran :-) No one can escape the fact that the phenomenon of remakes two years ago is impressive. Gone are those solitary pioneers like Kakarot. There are many people who have started making their versions of the classics and this seems unstoppable. The same can be said about our country where there are quite a few groups and people making great "remakes".
 
-Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in, the desire to learn, to collaborate with people and -speaking for myself- to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
+Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in, the desire to learn, to collaborate with people and —speaking for myself— to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
 
 _Eso es todo, Jorge. Enhorabuena por el trabajo realizado hasta ahora y suerte en el futuro... Si quieres añadir algo más a la entrevista, éste es tu momento... :-)_
 
