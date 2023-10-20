@@ -72,40 +72,70 @@ Bueno, soy ingeniero informático y como programador bastante experiencia. En lo
 
 Well, I am a computer engineer and have a lot of experience as a programmer. As far as games are concerned, I approached Direct X 3.0 at the time and I didn't go beyond making "botched" things in two dimensions, so I have suffered (I am suffering) a lot with the "remake". In principle, I used Visual C++ and DirectX to work but now that the game is in complete reconversion I have chosen to use free distribution tools (Dev-Cpp and Linux programming environments) and packages like Allegro or SDL.
 
+_El proyecto planteado fue muy ambicioso pero has tenido la suerte de contar con muchos colaboradores, ¿verdad?_
+
 _The proposed project was very ambitious but you have been lucky to have many collaborators, right?_
 
-Probably too ambitious, but at least on this occasion I have no deadlines. Regarding the collaborators, here I really have to praise so many people from dozens of countries who have contributed their bit or grain of sand. The response was absolutely extraordinary as soon as the website appeared. There are people who have dedicated many hours and the truth is that I am excited and feel very proud to be able to work with such great people. It would be unfair to cite some and not others, but I cannot help but mention the work of Davit (aka Matriax) because I know what he has worked on and how he has worked. To take off your hat.
+Probablemente demasiado ambicioso, pero al menos en esta ocasión no tengo plazos de entrega. Respecto a los colaboradores, aquí sí que tengo que deshacerme en alagos con tantísima gente de decenas de países que han aportado su granito o granazo de arena. La respuesta fue absolutamente extraordinaria en cuanto apareció la web. Hay personas que han dedicado muchísimas horas y la verdad que me emociono y me siento muy orgulloso de poder trabajar con gente tan estupenda. Sería injusto citar a unos y no a otros, pero no puedo menos de hacer mención al trabajo de Davit (alias Matriax) porque se lo que ha currado y cómo ha trabajado. Para quitarse el sombrero.
+
+Probably too ambitious, but at least on this occasion I have no deadlines. Regarding the collaborators, here I really have to praise so many people from dozens of countries who have contributed their bit or grain of sand. The response was absolutely extraordinary as soon as the website appeared. There are people who have dedicated many hours and the truth is that I am excited and feel very proud to be able to work with such great people. It would be unfair to cite some and not others, but I just have to mention the work of Davit (aka Matriax) because I know what he has worked on and how he has worked. To take off the hat.
+
+_Fruto de ese trabajo hace un año apareció "Head Over Heels PC". Sin embargo, de la segunda parte tenemos pocas noticias... ¿Recibes muchos e-mails preguntándote por "Head Over Heels 2"?_
 
 _As a result of that work, "Head Over Heels PC" appeared a year ago. However, we have little news about the second part... Do you receive many emails asking about "Head Over Heels 2"?_
 
+Llegados a este punto me sonrojo. Lo cierto es que el "remake" no está terminado. Aparte de corregir muchos fallos faltan por implantar las sombras y otros detalles. Llegó un punto, como ya he comentado, que me planteé pasar a Allegro para poder crear versiones para un gran número de plataformas y emplear Isomot o una variante del mismo en lugar de mi rudimentario motor isométrico. De eso hace ya bastantes meses pero no he podido. Fundé mi empresa de informática hace 10 meses y me absorbe todo mi tiempo aunque espero salir del pozo en el que me encuentro ahora y cuando pueda respirar, poder retormar el trabajo porque los colaboradores se lo merecen.
+
+Una vez que esté acabado el "remake" hacer la segunda parte será rápido. Hay muchas aportaciones realizadas por la gente que guardo como oro en paño en el giga largo de información relacionada con el proyecto. Sin embargo, hace ya bastante tiempo que no recibo mensajes, en parte porque el foro de Head over Heels 2 se encarga de hacerlo y porque mucha gente piensa (con razón) que el proyecto está abandonado.
+
 At this point I blush. The truth is that the "remake" is not finished. Apart from correcting many errors, shadows and other details remain to be implemented. There came a point, as I have already mentioned, that I considered moving to Allegro so that I could create versions for a large number of platforms and use Isomot or a variant of it instead of my rudimentary isometric engine. That was quite a few months ago but I haven't been able to. I founded my IT company 10 months ago and it absorbs all my time although I hope to get out of the hole I am in now and when I can breathe, to be able to return to work because the collaborators deserve it.
 
-Once the remake is finished, making the second part will be quick. There are many contributions made by people that I keep like gold in the long gig of information related to the project. However, it's been a while since I've received messages, partly because the Head over Heels 2 forum is responsible for doing so and because many people think (rightly) that the project is abandoned.
+Once the remake is finished, making the second part will be quick. There are many contributions made by people that I keep like gold in the long gig of information related to the project. However, it's been a while since I've received messages, partly because the Head over Heels 2 forum is responsible for doing so and because many people think (with reason) that the project is abandoned.
+
+_¿Y cuál es el estado actual del proyecto? ;-)_
 
 _And what is the current status of the project? ;-)_
 
-As I have already mentioned, it is in the process of being converted to Isomot and Allegro, pending shading and bug fixes.
+Como ya he comentado está en plena reconversión hacia Isomot y Allegro, pendiente del sombreado y corrección de fallos.
 
-_What main new features will "HoH2" have compared to the remake that we all know?_
+As I have already mentioned, it is in the process of being converted to Isomot and Allegro, pending shading and bug fixes
+
+_¿Qué novedades principales tendrá "HoH2" con respecto al remake que todos conocemos?_
+
+_What major new features will "HoH2" have compared to the remake that we all know?_
+
+Hay muchas ideas pero nada concreto. Hablamos de incluir cuatro personajes en lugar de dos, Head y Heels por un lado y otros dos por otra; incluir enemigos con comportamientos diferentes como un pájaro que volase por las salas, nuevos mundos como Aquarius donde alguno de los personajes pudiese bucear, etc. En fin, que no hemos puesto el listón bajito. ;-)
 
 There are many ideas but nothing concrete. We talked about including four characters instead of two, Head and Heels on the one hand and two others on the other; include enemies with different behaviors such as a bird that flies through the rooms, new worlds like Aquarius where one of the characters could dive, etc. In short, we have not set the bar low. ;-)
 
+_¿Hay algún otro juego que te gustaría reconstruir más adelante?_
+
 _Are there any other games you would like to remake later?_
+
+Sí, Fairlight I y II dentro de un mismo juego.
 
 Yes, Fairlight I and II within the same game.
 
-_From the point of view of areconstruction veteran, how do you evaluate these last few years in the world of remakes, both in Spain and abroad?_
+_Desde el punto de vista de un veterano de la reconstrucción, ¿cómo valoras estos últimos años en el mundo de los remakes, tanto en España como fuera?_
 
-Thanks for being a veteran :-) No one can escape the fact that the phenomenon of remakes two years ago is impressive. Gone are those solitary pioneers like Kakarot. There are many people who have started making their versions of the classics and this seems unstoppable. 
+_From the point of view of a reconstruction veteran, how do you evaluate these last few years in the world of remakes, both in Spain and abroad?_
 
-The same can be said about our country where there are quite a few groups and people making great remakes.
+Gracias por lo de veterano :-) A nadie escapa que el fenómeno de las reconstrucciones de dos años a esta parte resulta impresionante. Lejos quedan ya aquellos solitarios pioneros como Kakarot. Hay mucha gente que se ha puesto a realizar sus versiones de los clásicos y esto parace imparable. Lo mismo se puede decir de nuestro país donde hay bastantes grupos y personas realizando "remakes" buenísimos.
 
-Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in , the desire to learn , to collaborate with people and - I speak for myself - to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
+Ahora bien, la pregunta del millón es por qué. Es un fenómeno curioso donde entra la nostalgia, las ganas de aprender, de colaborar con gente y -hablo por mí- de poder realizar videojuegos que ven la luz y que de otra manera sería imposible que lo hiciesen o, al menos, que tuviesen repercusión.
+
+Thanks for being a veteran :-) No one can escape the fact that the phenomenon of remakes two years ago is impressive. Gone are those solitary pioneers like Kakarot. There are many people who have started making their versions of the classics and this seems unstoppable. The same can be said about our country where there are quite a few groups and people making great remakes.
+
+Now, the million dollar question is why. It is a curious phenomenon where nostalgia comes in , the desire to learn , to collaborate with people and -speaking for myself- to be able to make video games that see the light and that would otherwise be impossible to do or, at least, to have an impact.
+
+_Eso es todo, Jorge. Enhorabuena por el trabajo realizado hasta ahora y suerte en el futuro... Si quieres añadir algo más a la entrevista, éste es tu momento... :-)_
 
 _That's all, Jorge. Congratulations on the work done so far and good luck in the future... If you want to add something else to the interview, this is your moment... :-)_
 
+Simplemente, agredecer de corazón a Remakes Zone el interés que ha mostrado desde el principio por el proyecto y el apoyo que me habéis brindado. Mil gracias.
+
 Simply, I would like to heartily thank Remakes Zone for the interest they have shown in the project from the beginning and for the support you have given me. Thank you.
 
-© 2004 Alex Belencoso 4 para Remakes Zone
- 
+_© 2004 Alex Belencoso 4 para Remakes Zone_
+
 REMAKES ZONE © 2001-2006 [Addax MultiMedia4](https://web.archive.org/web/20061103151514/mailto:addaxmultimedia@remakeszone.com)
