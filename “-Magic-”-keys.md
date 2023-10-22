@@ -1,4 +1,4 @@
-Use [ option / alt  ] & [ shift ] & •
+Use [ option / alt ] & [ shift ] & •
 
 * [ r ] to restart current room
 * [ j ] to summon another character in active room
@@ -29,11 +29,11 @@ Miniature of room
 
 * [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize miniature
 
-_To see miniature switch scenery’s background off using [ option / alt  ] [ shift ] [ b ] or via game’s video menu_
+_To see miniature switch scenery’s background off using [ option / alt ] [ shift ] [ b ] or via game’s video menu_
 
-Inside screen of credits, [ option / alt  ] & [ shift ] & •
+Inside the credits screen, [ option / alt ] & [ shift ] & •
 
-* [ space ] scrolls it backwards and without [ option / alt  ] just stops scrolling, while just [ space ] without “ modifiers ” speeds up scrolling
+* [ space ] scrolls it backwards the same as [ b ] does it, and without [ option / alt ] stops scrolling, while just [ space ] without “ modifiers ” speeds up scrolling
 * [ left ], [ right ] moves field of text
 * [ numpad 0 ] resets horizontal offset to 0
 * [ l ] aligns it left
