@@ -33,9 +33,9 @@ _To see miniature switch scenery’s background off using [ option / alt ] [ shi
 
 Inside the credits screen, [ option / alt ] & [ shift ] & •
 
-* [ space ] scrolls it backwards the same as [ b ] does it, and without [ option / alt ] stops scrolling, while just [ space ] without “ modifiers ” speeds up scrolling
+* [ space ] scrolls it backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
 * [ left ], [ right ] moves field of text
-* [ numpad 0 ] resets horizontal offset to 0
+* [ numpad 0 ] resets the horizontal offset to 0
 * [ l ] aligns it left
 * [ c ] aligns it center
 * [ r ] aligns it right
