@@ -40,6 +40,6 @@ https://ae.linkedin.com/in/jorge-rodr%C3%ADguez-santos-7914b164
 
 https://github.com/helmantika
 
-## The Jorge’s story about his incredible love for the Spanish language and particularly about “Cervanteso, un proyecto altruista”
+### The Jorge’s story about his incredible love for the Spanish language and particularly about “Cervanteso, un proyecto altruista”
 
 https://p10.helmantika.com/2022/06/07/memorias-de-un-proyecto-altruista-cervanteso/
