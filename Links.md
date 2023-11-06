@@ -35,3 +35,11 @@ https://zxart.ee/eng/authors/r/ricardo-oyon-rodriguez/
 https://ae.linkedin.com/in/jorge-rodr%C3%ADguez-santos-7914b164
 
 ![Screenshot_20231008-224843](https://github.com/dougmencken/HeadOverHeels/assets/3457110/6bd8ecd3-950f-4d2d-b8cc-b4e6ace3e0f7)
+
+### Jorge’s appearance on `github`
+
+https://github.com/helmantika
+
+## The Jorge’s story about his incredible love for the Spanish language and particularly about “Cervanteso, un proyecto altruista”
+
+https://p10.helmantika.com/2022/06/07/memorias-de-un-proyecto-altruista-cervanteso/
