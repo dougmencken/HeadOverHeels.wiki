@@ -22,6 +22,10 @@ https://www.eurogamer.net/the-making-of-head-over-heels
 
 https://www.wizwords.net/chatting-with-bernie-drummond
 
+### Jon Ritman's site
+
+http://www.ritman.co.uk/
+
 ### “Interactivity and signification in Head Over Heels” by Jan Van Looy
 
 https://www.gamestudies.org/0302/vanlooy/
