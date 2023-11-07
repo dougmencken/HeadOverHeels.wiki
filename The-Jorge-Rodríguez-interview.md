@@ -1,4 +1,4 @@
-### The interview with Jorge Rodríguez on `remakeszone.com`, September 2004
+### The Jorge Rodríguez interview on `remakeszone.com`, September 2004
 
 * copied from https://web.archive.org/web/20061103151514/http://www.remakeszone.com/gente/entrevis/entrevis.php?id=7&lng=spanish&seccion=entrevista
 
