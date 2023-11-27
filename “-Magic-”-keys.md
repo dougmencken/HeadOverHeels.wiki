@@ -3,7 +3,8 @@ Use [ option / alt ] & [ shift ] & •
 * [ r ] to restart current room
 * [ j ] to summon another character in active room
 * [ i ] for infinite lives
-* [ c ] for inviolability, in other words “ immunity to collisions with mortal items ”
+* [ c ] for inviolability, in other words, “ immunity to collisions with mortal items ”
+* [ y ] for _temporary_ invulnerability, as when taking a bonus bunny
 * [ = ( + ) ] to add one life for active character, 99 is maximum, limit superior
 * [ - ] to remove fences in room, it’s very useful in first rooms
 * [ d ] to make items in room don’t disappear on jump into
