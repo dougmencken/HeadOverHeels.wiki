@@ -6,7 +6,7 @@ Use [ option / alt ] & [ shift ] & •
 * [ c ] for inviolability, in other words, “ immunity to collisions with mortal items ”
 * [ y ] for _temporary_ invulnerability, as when taking a bonus bunny
 * [ = ( + ) ] to add one life for active character, 99 is maximum, limit superior
-* [ - ] to remove fences in room, it’s very useful in first rooms
+* [ - ] to remove fences and bricks in room, it’s very useful in the first rooms
 * [ d ] to make items in room don’t disappear on jump into
 * [ l ] to liberate the current planet, the planet’s crown appears in the active room, and when all the crowns are collected, teleport the active character to the last room
 * [ f ] to toggle between drawing at the full screen and drawing in the window at any time
