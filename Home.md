@@ -1,1 +1,1 @@
-Welcome to wiki of Head over Heels
+Welcome to the Head over Heels remake wiki
