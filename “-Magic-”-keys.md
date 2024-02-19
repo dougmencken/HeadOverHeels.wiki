@@ -31,8 +31,6 @@ Miniature of room
 
 * [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize miniature
 
-_To see miniature switch scenery’s background off using [ option / alt ] [ shift ] [ b ] or via game’s video menu_
-
 Inside the credits screen, [ option / alt ] & [ shift ] & •
 
 * [ space ] scrolls it backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
