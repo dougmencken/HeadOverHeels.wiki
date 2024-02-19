@@ -34,8 +34,6 @@ Miniature of room
 Inside the credits screen, [ option / alt ] & [ shift ] & •
 
 * [ space ] scrolls it backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
-* [ left ], [ right ] moves field of text
+* [ left ], [ right ] moves the text horizontally 
 * [ numpad 0 ] resets the horizontal offset to 0
-* [ l ] aligns it left
-* [ c ] aligns it center
-* [ r ] aligns it right
+* [ l ], [ c ], [ r ] aligns the text left, center, or right
