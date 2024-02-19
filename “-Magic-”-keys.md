@@ -1,7 +1,8 @@
 Use [ option / alt ] & [ shift ] & •
 
-* [ r ] to restart current room
-* [ j ] to summon another character in active room
+* [ s ] to eat the reincarnation fish right here right now
+* [ r ] to restart the current room
+* [ j ] to summon another character in the active room
 * [ i ] for infinite lives
 * [ c ] for inviolability, in other words, “ immunity to collisions with mortal items ”
 * [ y ] for _temporary_ invulnerability, as when taking a bonus bunny
@@ -24,7 +25,7 @@ Characters may fly
 * [ alt / option ] [ page up ] to begin to fly
 * [ alt / option ] [ page down ] to end flying and feel gravity again
 * [ shift ] [ page down ] to move down when flying
-* { chosen key for jump } to move up when flying
+* { the chosen key for jump } to move up when flying
 
 Miniature of room
 
