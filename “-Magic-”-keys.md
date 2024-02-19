@@ -2,7 +2,7 @@ Use [ option / alt ] & [ shift ] & •
 
 * [ s ] to eat the reincarnation fish right here right now
 * [ r ] to restart the current room
-* [ j ] to summon another character in the active room
+* [ j ] to summon the second character in the active room
 * [ i ] for infinite lives
 * [ c ] for inviolability, in other words, “ immunity to collisions with mortal items ”
 * [ y ] for _temporary_ invulnerability, as when taking a bonus bunny
@@ -13,10 +13,10 @@ Use [ option / alt ] & [ shift ] & •
 * [ f ] to toggle between drawing at the full screen and drawing in the window at any time
 * [ b ] to toggle drawing of the scenery’s background decor
 * [ m ] to toggle drawing of room miniatures
-* [ t ] to toggle playing of melodies on entry to room
-* [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move camera
-* [ keypad 5 ] to center camera on room
-* [ keypad 0 ] to center camera on character
+* [ t ] to toggle playing of melodies on entering rooms
+* [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move the camera
+* [ keypad 5 ] to center camera on the room
+* [ keypad 0 ] to center camera on the character
 * [ . ] to toggle drawing on the transparency chequerboard
 * [ v ] to record what happens on the game's screen
 
@@ -29,7 +29,7 @@ Characters may fly
 
 Miniature of room
 
-* [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize miniature
+* [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize a miniature
 
 Inside the credits screen, [ option / alt ] & [ shift ] & •
 
