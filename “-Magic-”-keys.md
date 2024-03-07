@@ -3,6 +3,7 @@ Use [ option / alt ] & [ shift ] & •
 * [ s ] to eat the reincarnation fish right here right now
 * [ r ] to restart the current room
 * [ j ] to summon the second character in the active room
+* [ h ] for a hyperspace jump to a random room on the game map
 * [ i ] for infinite lives
 * [ c ] for inviolability, in other words, “ immunity to collisions with mortal items ”
 * [ y ] for _temporary_ invulnerability, as when taking a bonus bunny
