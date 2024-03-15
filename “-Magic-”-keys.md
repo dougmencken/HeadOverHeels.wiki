@@ -14,6 +14,7 @@
 * [ f ] to toggle between drawing at the full screen and drawing in the window at any time
 * [ b ] to toggle drawing of the scenery’s background decor
 * [ m ] to toggle drawing of room miniatures
+* [ w ] to toggle drawing of walls
 * [ t ] to toggle playing of melodies on entering rooms
 * [ . ] to toggle drawing on the transparency chequerboard
 * [ v ] to record what happens on the game's screen
