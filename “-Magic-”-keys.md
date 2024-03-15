@@ -40,9 +40,9 @@ Hold [ shift ] and type
 
 #### Inside the credits screen
 
-Hold [ option / alt ] & [ shift ] & type
+[ option / alt ] & [ shift ] &
 
-* [ space ] scrolls it backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
+* [ space ] scrolls the text backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
 * [ left ], [ right ] moves the text horizontally 
 * [ numpad 0 ] resets the horizontal offset to 0
 * [ l ], [ c ], [ r ] aligns the text left, center, or right
