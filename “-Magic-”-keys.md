@@ -1,4 +1,4 @@
-Use [ option / alt ] & [ shift ] & •
+#### Use [ option / alt ] & [ shift ] & •
 
 * [ s ] to eat the reincarnation fish right here right now
 * [ r ] to restart the current room
@@ -15,24 +15,31 @@ Use [ option / alt ] & [ shift ] & •
 * [ b ] to toggle drawing of the scenery’s background decor
 * [ m ] to toggle drawing of room miniatures
 * [ t ] to toggle playing of melodies on entering rooms
-* [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move the camera
-* [ keypad 5 ] to center camera on the room
-* [ keypad 0 ] to center camera on the character
 * [ . ] to toggle drawing on the transparency chequerboard
 * [ v ] to record what happens on the game's screen
 
-Characters may fly
+#### Characters may fly
 
 * [ alt / option ] [ page up ] to begin to fly
 * [ alt / option ] [ page down ] to end flying and feel gravity again
 * [ shift ] [ page down ] to move down when flying
 * { the chosen key for jump } to move up when flying
 
-Miniature of room
+#### Camera
+
+Hold [ shift ] and type
+
+* [ keypad 4 ], [ keypad 6 ], [ keypad 8 ], [ keypad 2 ] to move the camera
+* [ keypad 5 ] to center camera on the room
+* [ keypad 0 ] to center camera on the character
+
+#### Miniature of room
 
 * [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize a miniature
 
-Inside the credits screen, [ option / alt ] & [ shift ] & •
+#### Inside the credits screen
+
+Hold [ option / alt ] & [ shift ] & type
 
 * [ space ] scrolls it backwards the same as [ b ] does it, [ shift ] & [ space ] without [ option / alt ] stops scrolling, while just [ space ] speeds scrolling up
 * [ left ], [ right ] moves the text horizontally 
