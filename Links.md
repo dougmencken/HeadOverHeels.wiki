@@ -10,6 +10,10 @@ https://computeremuzone.com/ficha/93/head-over-heels-remake&sec=remakes&l=en
 
 https://github.com/simon-frankau/head-over-heels
 
+### Simon Frankau’s blog – Reversing ‘Head Over Heels’
+
+https://arbitrary.name/blog/all/hoh.html
+
 ### Play Head Over Heels for ZX Spectrum online on `OldGames.sk`
 
 https://online.oldgames.sk/play/spectrum/head-over-heels/7991
