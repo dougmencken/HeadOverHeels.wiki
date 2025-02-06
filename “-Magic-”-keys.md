@@ -16,7 +16,7 @@
 * [ m ] to toggle drawing of room miniatures
 * [ w ] to toggle drawing of walls
 * [ t ] to toggle playing of melodies on entering rooms
-* [ . ] to toggle drawing on the transparency chequerboard
+* [ / ] to toggle drawing on the transparency chequerboard
 * [ v ] to record what happens on the game's screen
 
 #### Characters may fly
@@ -36,7 +36,7 @@ Hold [ shift ] and type
 
 #### Miniature of room
 
-* [ shift ] [ keypad + ] or [ shift ] [ keypad - ] to resize a miniature
+* [ shift ] [ . ( > ) ] or [ shift ] [ keypad + ], [ shift ] [ , ( < ) ] or [ shift ] [ keypad - ] to resize a miniature
 
 #### Inside the credits screen
 
