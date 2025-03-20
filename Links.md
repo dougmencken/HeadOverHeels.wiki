@@ -2,6 +2,12 @@
 
 https://www.rllmukforum.com/index.php?/topic/332747-the-open-source-remake-of-head-over-heels-not-retrospec%E2%80%99s/
 
+### The web browser based remake of the Head over Heels game by Jim Higson
+
+The first one that can be played (without emulation) on mobile devices like smartphones
+
+https://blockstack.ing
+
 ### The Jorge “helmantika” Rodríguez' version 1.0.1 on `computeremuzone.com`
 
 https://computeremuzone.com/ficha/93/head-over-heels-remake&sec=remakes&l=en
