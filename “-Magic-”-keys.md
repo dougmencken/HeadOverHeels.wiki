@@ -15,7 +15,8 @@
 * [ b ] to toggle drawing of the scenery’s background decor
 * [ m ] to toggle drawing of room miniatures
 * [ w ] to toggle drawing of walls
-* [ t ] to toggle playing of melodies on entering rooms
+* [ e ] to toggle playing of room entry tunes
+* [ t ] to instantly give characters their tools, horn (with box of doughnuts) and handbag
 * [ / ] to toggle drawing on the transparency chequerboard
 * [ v ] to record what happens on the game's screen
 
