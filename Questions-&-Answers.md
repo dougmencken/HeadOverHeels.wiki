@@ -17,7 +17,7 @@ When the game is paused, the “**escape**” [ **esc** ] key finishes the game 
 ### Q : How do I save my game progress?
 
 A :
-To save the current in-game progress, you either eat the **reincarnation fish** ![reincarnation fish](https://raw.githubusercontent.com/dougmencken/HeadOverHeels/master/gamedata/gfx/items/fish.png) found in some game rooms _exactly [like in the original Ritman and Drummond’s game](https://ia800604.us.archive.org/view_archive.php?archive=/1/items/World_of_Spectrum_June_2017_Mirror/World%20of%20Spectrum%20June%202017%20Mirror.zip&file=World%20of%20Spectrum%20June%202017%20Mirror/sinclair/games-info/h/HeadOverHeels.txt)_
+To save the current in-game progress, you either (like in the original Ritman and Drummond’s game) eat the **reincarnation fish** ![reincarnation fish](https://raw.githubusercontent.com/dougmencken/HeadOverHeels/master/gamedata/gfx/items/fish.png) found in some game rooms
 ```
 Reincarnation Fish
 ------------------
